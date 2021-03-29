@@ -34,3 +34,93 @@ Los héroes están definidos por clases:
   * Armas Iniciales:
 
   * Armadura Inicial:
+
+* Clérigo: Los clérigos son unidades especializadas en los hechizos de curación y protección, aunque tienen bastantes dificultades para esquivar los ataques de los enemigos.
+    * Fuerza: Valores entre 5 y 10
+    * Constitución: Valores entre 15 y 20
+    * Destreza: Valores entre 1 y 5
+    * Inteligencia: Valores entre 10 y 15
+  * Vida: 16
+  * Maná: 20
+  * Armas Iniciales:
+
+  * Armadura Inicial:
+
+* Guerrero: Los guerreros son unidades especializadas en el combate físico dada su fuerza y resistencia, pero que no cuentan con muchos hechizos y/o habilidades.
+    * Fuerza: Valores entre 15 y 20
+    * Constitución: Valores entre 5 y 10
+    * Destreza: Valores entre 10 y 15
+    * Inteligencia: Valores entre 1 y 5
+  * Vida: 20
+  * Maná: 16
+  * Armas Iniciales:
+
+  * Armadura Inicial:
+
+* Paladín: Los paladines son unidades lentas pero muy resistentes, especializándose en el combate físico y en los hechizos y/o habilidades de protección.
+    * Fuerza: Valores entre 10 y 15
+    * Constitución: Valores entre 15 y 20
+    * Destreza: Valores entre 1 y 5
+    * Inteligencia: Valores entre 5 y 10
+  * Vida: 20
+  * Maná: 16
+  * Armas Iniciales:
+
+  * Armadura Inicial:
+
+* Bárbaro: Los bárbaros son unidades especializadas en el combate físico, aunque cuentan con un limitado número de hechizos y/o habilidades, los cuales suelen estar enfocados en aumentar su poder de ataque.
+    * Fuerza: Valores entre 15 y 20
+    * Constitución: Valores entre 10 y 15
+    * Destreza: Valores entre 5 y 10
+    * Inteligencia: Valores entre 1 y 5
+  * Vida: 24
+  * Maná: 12
+  * Armas Iniciales:
+
+  * Armadura Inicial:
+
+* Explorador: Los exploradores son unidades veloces pero con poca resistencia, que suelen estar especializadas en ataques débiles que afectan a varios enemigos en un solo turno.
+    * Fuerza: Valores entre 10 y 15
+    * Constitución: Valores entre 1 y 5
+    * Destreza: Valores entre 15 y 20
+    * Inteligencia: Valores entre 5 y 10
+  * Vida: 16
+  * Maná: 20
+  * Armas Iniciales:
+
+  * Armadura Inicial:
+
+* Pícaro: Los pícaros son unidades veloces pero débiles en el combate físico, que poseen numerosos hechizos y/o habilidades especializadas en generar estados alterados en los enemigos.
+    * Fuerza: Valores entre 5 y 10
+    * Constitución: Valores entre 1 y 5
+    * Destreza: Valores entre 15 y 20
+    * Inteligencia: Valores entre 10 y 15
+  * Vida: 16
+  * Maná: 20
+  * Armas Iniciales:
+
+  * Armadura Inicial:
+
+* Druida: Los druidas son unidades cambiantes, que comienzan los combates como unidades débiles en el combate físico pero con un gran arsenal de hechizos ofensivos. Tras finalizar varios turnos, si el jugador prefiere un estilo de juego más agresivo, podrá cambiar a la forma de bestia.
+    * Fuerza: Valores entre 1 y 5
+    * Constitución: Valores entre 10 y 15
+    * Destreza: Valores entre 5 y 10
+    * Inteligencia: Valores entre 15 y 20
+  * Vida: 16
+  * Maná: 20
+  * Armas Iniciales:
+
+  * Armadura Inicial:
+
+* Bestia: En esta forma, el druida, tendrá mucha fuerza y resistencia a cambio de anular su capacidad para lanzar hechizos.
+    * Fuerza: Valores entre 15 y 20
+    * Constitución: Valores entre 5 y 10
+    * Destreza: Valores entre 10 y 15
+    * Inteligencia: Valores entre 1 y 5
+  * Vida: 16
+  * Maná: 20
+  * Armas Iniciales:
+
+  * Armadura Inicial:
+
+* Gran Archimago: Cuenta con numerosos mercenarios contratados en la taberna y procura obtener la mayor cantidad de beneficios en el proceso, ya sea invirtiendo la mínima cantidad de monedas en los supuestos héroes o saqueando los laberínticos pasillos infestados de monstruos de la cambiante mazmorra donde reside la temible criatura.

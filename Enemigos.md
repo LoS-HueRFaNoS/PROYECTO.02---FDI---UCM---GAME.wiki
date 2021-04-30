@@ -60,3 +60,34 @@ Una enorme criatura con poca inteligencia, que recorre el laberinto durante el d
 * **Luz:** Débil
 * **Oscuridad:** Normal
 
+# Esqueleto
+
+Un cadáver desprovisto de carne, creado gracias a la magia nigromántica del Lich, que protegerá el camino hacia su creador sin descanso.     
+
+### Estadísticas:
+
+* **Salud:** 13
+* **Maná:** 12
+* **Fuerza:** 10
+* **Destreza:** 15
+* **Constitución:** 14
+* **Inteligencia:** 6
+
+### Recompensas:
+
+* **Experiencia:** 50
+* **Dinero:** 25
+
+### Debilidades: 
+
+* **Contundente:** Normal
+* **Perforante:** Normal
+* **Cortante:** Normal
+* **Fuego:** Normal
+* **Agua:** Normal
+* **Hielo:** Normal
+* **Tierra:** Normal
+* **Viento:** Normal
+* **Luz:** Normal
+* **Oscuridad:** Normal
+

@@ -339,3 +339,65 @@ El mayor logro del Lich y, de igual manera, la mayor amenaza que oculta el laber
 * **Viento:** Normal
 * **Luz:** Muy débil
 * **Oscuridad:** Inmune
+
+# Gusano gigante
+
+Una gigantesca bestia que reside en el subsuelo del laberinto, emergiendo cada cierto tiempo con el fin de engullir a los incautos que tengan la desdicha de caminar hacia sus fauces.     
+
+### Estadísticas:
+
+* **Salud:** 60
+* **Maná:** 10
+* **Fuerza:** 20
+* **Destreza:** 7
+* **Constitución:** 15
+* **Inteligencia:** 1
+
+### Recompensas:
+
+* **Experiencia:** 200
+* **Dinero:** 100
+
+### Debilidades: 
+
+* **Contundente:** Normal
+* **Perforante:** Normal
+* **Cortante:** Normal
+* **Fuego:** Normal
+* **Agua:** Normal
+* **Hielo:** Normal
+* **Tierra:** Normal
+* **Viento:** Normal
+* **Luz:** Normal
+* **Oscuridad:** Normal
+
+# Banshee
+
+El fantasma de una mujer resucitada por los poderes del Lich, cuyo final resultó ser bastante violento. Vaga por el laberinto gritando en pena, con intención de que todos sean testigos de su dolor.     
+
+### Estadísticas:
+
+* **Salud:** 58
+* **Maná:** 24
+* **Fuerza:** 1
+* **Destreza:** 14
+* **Constitución:** 10
+* **Inteligencia:** 12
+
+### Recompensas:
+
+* **Experiencia:** 100
+* **Dinero:** 50
+
+### Debilidades: 
+
+* **Contundente:** Resistente
+* **Perforante:** Resistente
+* **Cortante:** Resistente
+* **Fuego:** Resistente
+* **Agua:** Normal
+* **Hielo:** Inmune
+* **Tierra:** Resistente
+* **Viento:** Débil
+* **Luz:** Débil
+* **Oscuridad:** Inmune

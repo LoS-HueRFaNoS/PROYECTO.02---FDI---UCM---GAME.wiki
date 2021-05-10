@@ -154,37 +154,6 @@ Una pequeña criatura desagradable, que mora en los recovecos del laberinto alim
 * **Luz:** Normal
 * **Oscuridad:** Normal
 
-# Goblin
-
-Una pequeña criatura desagradable, que mora en los recovecos del laberinto alimentándose de los restos de criaturas más grandes y saqueando todos los túmulos que no hayan sido profanados.     
-
-### Estadísticas:
-
-* **Salud:** 7
-* **Maná:** 20
-* **Fuerza:** 8
-* **Destreza:** 10
-* **Constitución:** 14
-* **Inteligencia:** 10
-
-### Recompensas:
-
-* **Experiencia:** 20
-* **Dinero:** 10
-
-### Debilidades: 
-
-* **Contundente:** Normal
-* **Perforante:** Normal
-* **Cortante:** Normal
-* **Fuego:** Normal
-* **Agua:** Normal
-* **Hielo:** Normal
-* **Tierra:** Normal
-* **Viento:** Normal
-* **Luz:** Normal
-* **Oscuridad:** Normal
-
 # Death Knight
 
 Un poderoso paladín resucitado con magia oscura, que ha jurado servir al Lich contra cualquier tipo de amenaza. A diferencia de otros no-muertos, el Death Knight muestra un carácter cruel pero calculador, sin dejarse llevar en ningún momento por los instintos.     

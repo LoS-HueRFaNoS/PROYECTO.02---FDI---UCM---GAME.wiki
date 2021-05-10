@@ -185,9 +185,9 @@ Una pequeña criatura desagradable, que mora en los recovecos del laberinto alim
 * **Luz:** Normal
 * **Oscuridad:** Normal
 
-# Death Knigth
+# Death Knight
 
-Un poderoso paladín resucitado con magia oscura, que ha jurado servir al Lich contra cualquier tipo de amenaza. A diferencia de otros no-muertos, el Death Knigth muestra un carácter cruel pero calculador, sin dejarse llevar en ningún momento por los instintos.     
+Un poderoso paladín resucitado con magia oscura, que ha jurado servir al Lich contra cualquier tipo de amenaza. A diferencia de otros no-muertos, el Death Knight muestra un carácter cruel pero calculador, sin dejarse llevar en ningún momento por los instintos.     
 
 ### Estadísticas:
 

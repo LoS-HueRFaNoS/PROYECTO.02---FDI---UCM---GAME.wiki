@@ -1,1 +1,3 @@
 _**The Elemental Maze**_ narra las desdichas del Gran Archimago durante sus numerosos intentos por acabar con un poderoso Lich que aterroriza los pueblos cercanos a la Torre de Magia, intentando eliminar a la amenaza con numerosos mercenarios contratados en la taberna y procurando obtener la mayor cantidad de beneficios en el proceso, ya sea invirtiendo la mínima cantidad de monedas en los supuestos héroes o saqueando los laberínticos pasillos infestados de monstruos de la cambiante mazmorra donde reside la temible criatura.
+
+![](https://www.pcgames.de/screenshots/original/2020/04/YesYourGrace-PCGAMES-Review-Test-004-pc-games1.jpg)

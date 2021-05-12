@@ -11,22 +11,22 @@
 * Destello:
 * Rayo luminoso:
 * Sombra toxica:
-* Vortice de oscuridad:
+* Vórtice de oscuridad:
 * Tsunami:
-* Vortice de agua:
+* Vórtice de agua:
 * Curación:
-* Curacion en masa:
+* Curación en masa:
 * Metamorfosis:
 * Oda del gladiador:
 * Oda de viento:
-* Projectiles de roca:
+* Proyectiles de roca:
 * Golpe duro:
 * Sacrificio:
 * Sed de Sangre:
-* Proteccion divina:
-* Meditacion:
+* Protección divina:
+* Meditación:
 * Aligerar:
 * Fortalecer:
 * Endurecer:
 * Lanzamiento de hachas:
-* Determinacion:
+* Determinación:
